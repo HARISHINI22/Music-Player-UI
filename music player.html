@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Music Player</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .music-player {
+            background-color: #333;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        .album-info {
+            margin-bottom: 20px;
+        }
+        .album-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border: 2px solid #444;
+        }
+        .album-name {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            color: #fff;
+        }
+        .author {
+            font-size: 1rem;
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        .about-album {
+            font-size: 0.9rem;
+            color: #ccc;
+            line-height: 1.4;
+        }
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .control-btn {
+            background-color: #fff;
+            color: #333;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+        .control-btn:hover {
+            background-color: #007bff; 
+            color: #fff;
+        }
+        .lyrics {
+            text-align: left;
+        }
+        .lyrics h2 {
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        .lyrics pre {
+            font-size: 0.9rem;
+            color: #ccc; 
+            line-height: 1.5;
+            font-family: Arial, sans-serif;
+        }
+        @media (max-width: 480px) {
+            .album-photo {
+                width: 150px;
+                height: 150px;
+            }
+            .control-btn {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="music-player">
+        <div class="album-info">
+            <img src="image.png" alt="Album Cover" class="album-photo">
+            <h1 class="album-name">Album Name: I wanna be Yours</h1>
+            <p class="author">Author: Arctic Monkeys</p>
+            <p class="about-album">
+                A collection of soothing tracks for late-night listening.
+            </p>
+        </div>
+        <div class="controls">
+            <button class="control-btn">⏮️</button>
+            <button class="control-btn">▶️</button>
+            <button class="control-btn">⏸️</button>
+            <button class="control-btn">⏭️</button>
+        </div>
+        <div class="lyrics">
+            <h2>Lyrics</h2>
+            <pre>
+I just wanna be yours
+Secrets I have held in my heart
+Are harder to hide than I thought
+Maybe I just wanna be yours
+I wanna be yours, I wanna be yours
+Wanna be yours
+Wanna be yours
+Wanna be yours
+            </pre>
+        </div>
+    </div>
+</body>
+</html>
